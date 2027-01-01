@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Heart, ShoppingBag, Star } from "lucide-react";
 import { useState } from "react";
 import { Product } from "@/types/product";
+import { addToGuestCart } from "@/lib/cart";
 
 interface ProductCardProps {
   product: Product;
@@ -14,6 +15,15 @@ export default function ProductCard({
 }: ProductCardProps) {
   const [wishlist, setWishlist] = useState(false);
   const [imageHovered, setImageHovered] = useState(false);
+
+  function handleAddToCart(
+    event: React.MouseEvent<HTMLButtonElement>
+  ) {
+    event.preventDefault();
+    event.stopPropagation();
+
+    addToGuestCart(product, 1);
+  }
 
   const discount =
     product.compareAtPrice
@@ -107,15 +117,15 @@ export default function ProductCard({
         {/* Quick Add */}
 
         <button
+          type="button"
+          onClick={handleAddToCart}
           className="absolute bottom-3 right-3 flex h-9 w-9 translate-y-2 items-center justify-center bg-white text-black opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100"
-          aria-label="Add to cart"
+          aria-label={`Add ${product.name} to cart`}
         >
-
           <ShoppingBag
             size={16}
             strokeWidth={1.5}
           />
-
         </button>
 
       </div>

@@ -2,77 +2,6 @@ import { Product } from "@/types/product";
 
 export const products: Product[] = [
   {
-    id: "car-001",
-    name: "Carbon Fibre Rear Spoiler",
-    slug: "carbon-fibre-rear-spoiler",
-    brand: "Apex",
-    category: "car",
-    subcategory: "Exterior",
-    price: 7999,
-    compareAtPrice: 9999,
-    rating: 4.8,
-    reviewCount: 24,
-    image: "/images/product-spoiler.jpg",
-    hoverImage: "/images/product-spoiler-hover.jpg",
-    badge: "BESTSELLER",
-    inStock: true,
-    featured: true,
-  },
-
-  {
-    id: "car-002",
-    name: "Premium LED Headlight Kit",
-    slug: "premium-led-headlight-kit",
-    brand: "Nova",
-    category: "car",
-    subcategory: "Lighting",
-    price: 4499,
-    compareAtPrice: 5999,
-    rating: 4.7,
-    reviewCount: 18,
-    image: "/images/product-led.jpg",
-    hoverImage: "/images/product-led-hover.jpg",
-    badge: "SALE",
-    inStock: true,
-    featured: true,
-  },
-
-  {
-    id: "car-003",
-    name: "Performance Air Filter",
-    slug: "performance-air-filter",
-    brand: "Torque",
-    category: "car",
-    subcategory: "Performance",
-    price: 2999,
-    rating: 4.6,
-    reviewCount: 31,
-    image: "/images/product-air-filter.jpg",
-    hoverImage: "/images/product-air-filter-hover.jpg",
-    badge: "NEW",
-    inStock: true,
-    featured: true,
-  },
-
-  {
-    id: "car-004",
-    name: "Premium Steering Wheel Cover",
-    slug: "premium-steering-wheel-cover",
-    brand: "Apex",
-    category: "car",
-    subcategory: "Interior",
-    price: 1899,
-    compareAtPrice: 2499,
-    rating: 4.5,
-    reviewCount: 42,
-    image: "/images/product-steering.jpg",
-    hoverImage: "/images/product-steering-hover.jpg",
-    badge: "SALE",
-    inStock: true,
-    featured: true,
-  },
-
-  {
     id: "bike-001",
     name: "Premium Motorcycle Phone Mount",
     slug: "premium-motorcycle-phone-mount",
@@ -89,7 +18,6 @@ export const products: Product[] = [
     inStock: true,
     featured: true,
   },
-
   {
     id: "bike-002",
     name: "LED Motorcycle Auxiliary Lights",
@@ -106,7 +34,6 @@ export const products: Product[] = [
     inStock: true,
     featured: true,
   },
-
   {
     id: "bike-003",
     name: "Motorcycle Touring Tank Bag",
@@ -124,7 +51,6 @@ export const products: Product[] = [
     inStock: true,
     featured: true,
   },
-
   {
     id: "bike-004",
     name: "Performance Motorcycle Levers",

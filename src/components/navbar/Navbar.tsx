@@ -1,5 +1,6 @@
 "use client";
 
+import CartCount from "@/components/cart/CartCount";
 import { useState } from "react";
 import {
   Search,
@@ -239,9 +240,7 @@ export default function Navbar() {
                   strokeWidth={1.5}
                 />
 
-                <span className="absolute -right-2 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-white px-1 text-[9px] font-bold text-black">
-                  0
-                </span>
+                <CartCount />
               </a>
 
             </div>
